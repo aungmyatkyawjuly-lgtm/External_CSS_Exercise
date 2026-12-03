@@ -1,0 +1,23 @@
+body{
+    background-color: black;
+}
+H2{
+    color: red;
+    text-align: center;
+}
+p{
+    color: white;
+}
+li{
+    color: white
+}
+nav{
+    background-color: white;
+    text-align: center;
+    padding: 10px;
+}
+footer{
+    color: white;
+    padding: 10px;
+    margin-bottom: auto;
+}
